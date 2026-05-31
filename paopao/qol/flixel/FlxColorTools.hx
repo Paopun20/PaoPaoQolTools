@@ -2,12 +2,12 @@ package paopao.qol.flixel;
 
 import flixel.util.FlxColor;
 
-using paopao.qol.haxe.FloatTools;
+import paopao.qol.haxe.FloatTools;
 
 class FlxColorTools {
 	public static function lerpColor(a:FlxColor, b:FlxColor, t:Float):FlxColor
-		return FlxColor.fromRGBFloat(lerp(a.redFloat, b.redFloat, t), lerp(a.greenFloat, b.greenFloat, t), lerp(a.blueFloat, b.blueFloat, t),
-			lerp(a.alphaFloat, b.alphaFloat, t));
+		return FlxColor.fromRGBFloat(FloatTools.lerp(a.redFloat, b.redFloat, t), FloatTools.lerp(a.greenFloat, b.greenFloat, t), FloatTools.lerp(a.blueFloat, b.blueFloat, t),
+			FloatTools.lerp(a.alphaFloat, b.alphaFloat, t));
 
 	public static inline function withAlpha(color:FlxColor, alpha:Float):FlxColor {
 		color.alphaFloat = clamp(alpha, 0, 1);
